@@ -1158,6 +1158,7 @@ npm run dev:web</code></pre>
     descriptionNode.textContent = project.description;
     linkNode.href = project.url || "#";
     linkNode.hidden = !project.url;
+    linkNode.style.display = project.url ? "" : "none";
     renderList(featuresNode, project.features);
     renderList(tagsNode, project.tags);
     renderReadme(project);
