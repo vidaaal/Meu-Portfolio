@@ -599,9 +599,36 @@ function setupProjectDetails() {
 
   const details = new Map([
     [
-      "EcoWay",
+      "Sincronização de projetos",
       {
         index: "Projeto 001",
+        title: "Sincronização de projetos",
+        description:
+          "A lista era a fonte oficial, mas uma planilha precisava manter os mesmos registros para alimentar um relatório. Implementei dois fluxos no Power Automate para espelhar a lista no Excel.",
+        features: [
+          "Criação e atualização pelo identificador do projeto",
+          "Conferência periódica para remover do Excel registros excluídos na origem",
+          "Conversão de descrições de HTML para texto",
+          "Validação de criação, atualização e exclusão",
+        ],
+        tags: ["Microsoft Lists", "Power Automate", "Excel"],
+        AreadmeHtml: `
+          <section class="Areadme-section">
+            <h3>Solução</h3>
+            <p>Um fluxo cria ou atualiza a linha existente usando o identificador do projeto. Outro compara as bases a cada cinco minutos e remove da planilha as linhas sem registro correspondente na lista.</p>
+            <img src="assets/sincronizacao-projetos.svg" alt="Diagrama ilustrativo: Lists, Power Automate e Excel" />
+          </section>
+          <section class="Areadme-section">
+            <h3>Validação e escopo</h3>
+            <p>Testei a entrada de um novo projeto, a alteração sem duplicar a linha e a exclusão na origem. Minha contribuição foi na integração dos dados, não na construção do painel. O diagrama é ilustrativo e não contém dados internos.</p>
+          </section>
+        `,
+      },
+    ],
+    [
+      "EcoWay",
+      {
+        index: "Projeto 002",
         slug: "ecoway",
         title: "EcoWay",
         url: "https://ecoway-fly.onrender.com",
@@ -850,7 +877,7 @@ corepack pnpm run build</code></pre>
     [
       "Salute Studio Pilates",
       {
-        index: "Projeto 002",
+        index: "Projeto 003",
         slug: "salute",
         title: "Salute Studio Pilates",
         url: "https://salutestudiopilates.com/",
@@ -945,7 +972,7 @@ corepack pnpm run build</code></pre>
     [
       "JoJo API",
       {
-        index: "Projeto 003",
+        index: "Projeto 004",
         slug: "jojo-api",
         title: "JoJo API",
         url: "https://meu-projeto-api-9onq.onrender.com/",
@@ -1013,7 +1040,7 @@ corepack pnpm run build</code></pre>
     [
       "UniVerse",
       {
-        index: "Projeto 004",
+        index: "Projeto 005",
         slug: "universe",
         title: "UniVerse (em breve)",
         url: "",
@@ -1185,7 +1212,7 @@ function setupClickSparks() {
     const colors = ["#758741", "#a3b36b", "#4e5e2a", "#ffffff"];
 
     for (let i = 0; i < 10; i += 1) {
-      const particle = document.cAreateElement("span");
+      const particle = document.createElement("span");
       const angle = (Math.PI * 2 * i) / 10;
       const distance = 24 + Math.random() * 46;
 
