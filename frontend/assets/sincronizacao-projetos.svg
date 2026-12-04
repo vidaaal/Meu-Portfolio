@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-labelledby="title desc">
+  <title id="title">Sincronização de projetos</title>
+  <desc id="desc">Microsoft Lists é a origem. Dois fluxos do Power Automate criam, atualizam ou removem registros no Excel.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#627048" stroke-opacity=".18"/>
+    </pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#adcc70"/></marker>
+  </defs>
+  <rect width="900" height="540" fill="#10130f"/>
+  <rect width="900" height="540" fill="url(#grid)"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="55" y="106" fill="#adcc70" font-size="25" letter-spacing="3">AUTOMAÇÃO / 01</text>
+    <text x="55" y="173" fill="#f0f5e6" font-size="50" font-weight="700">Sincronização de projetos</text>
+    <g fill="#1c2419" stroke="#627048" stroke-width="2">
+      <rect x="55" y="247" width="204" height="138" rx="14"/>
+      <rect x="346" y="247" width="208" height="138" rx="14"/>
+      <rect x="641" y="247" width="204" height="138" rx="14"/>
+    </g>
+    <g fill="#eff4e5" font-size="25" font-weight="650" text-anchor="middle">
+      <text x="157" y="311">Microsoft Lists</text><text x="450" y="311">Power Automate</text><text x="743" y="311">Excel</text>
+    </g>
+    <g fill="#b8c6ac" font-size="19" text-anchor="middle">
+      <text x="157" y="346">Fonte de dados</text><text x="450" y="346">Dois fluxos</text><text x="743" y="346">Base espelhada</text>
+    </g>
+    <g stroke="#adcc70" stroke-width="2" marker-end="url(#arrow)"><path d="M276 316h51"/><path d="M571 316h51"/></g>
+    <text x="55" y="463" fill="#adcc70" font-size="21">CRIAR  /  ATUALIZAR  /  EXCLUIR</text>
+  </g>
+</svg>
