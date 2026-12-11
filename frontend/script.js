@@ -599,9 +599,72 @@ function setupProjectDetails() {
 
   const details = new Map([
     [
+      "Projetos e Experiências",
+      {
+        index: "001 · Experiências profissionais",
+        title: "Projetos & Experiências",
+        description: "Experiências com análise de processos, automação e integração em áreas como indústria, tecnologia, logística e recursos humanos.",
+        features: ["Levantamento de requisitos", "Modelagem de fluxos", "Testes e homologação"],
+        tags: ["BPMN", "Lecom", "Power Automate", "Integrações"],
+        AreadmeHtml: `
+          <section class="Areadme-section">
+            <h3>Automação de Cadastros Industriais</h3>
+            <p>Estruturação de fluxos de cadastro de produtos para exportação, com validações entre áreas, regras condicionais e notificações automatizadas.</p>
+            <p><small>BPMN · Lecom · Regras de negócio</small></p>
+          </section>
+          <section class="Areadme-section">
+            <h3>Gestão de Dispositivos Corporativos</h3>
+            <p>Modelagem de workflows para solicitar dispositivos móveis, encaminhar aprovações gerenciais e registrar a disponibilização dos equipamentos.</p>
+            <p><small>BPMN · Lecom · Workflow</small></p>
+          </section>
+          <section class="Areadme-section">
+            <h3>Gestão de Ativos de Tecnologia</h3>
+            <p>Estruturação de fluxos de solicitação de equipamentos de TI, com níveis de aprovação, decisões condicionais e registro de disponibilidade.</p>
+            <p><small>BPMN · Lecom · ITSM</small></p>
+          </section>
+          <section class="Areadme-section">
+            <h3>Governança de Acessos Corporativos</h3>
+            <p>Atuação em fluxos de solicitação e concessão de acessos, com aprovações hierárquicas, devolução para ajustes e registro de provisionamento.</p>
+            <p><small>BPMN · Lecom · Governança de TI</small></p>
+          </section>
+          <section class="Areadme-section">
+            <h3>Digitalização da Gestão de Frota</h3>
+            <p>Atuação em fluxos digitais de entrega e devolução de veículos, com confirmação de retirada, formalização de termos e tratamento de pendências.</p>
+            <p><small>BPMN · Lecom · Automação</small></p>
+          </section>
+          <section class="Areadme-section">
+            <h3>Gestão do Ciclo de Vida de Projetos</h3>
+            <p>Desenvolvimento de fluxos para organizar solicitações, aprovações, acompanhamento e encerramento de projetos.</p>
+            <p><small>Lecom · Aprovações · Homologação</small></p>
+          </section>
+          <section class="Areadme-section">
+            <h3>Automação e Integração de Dados Corporativos</h3>
+            <p>Desenvolvimento de automações para manter registros consistentes entre ferramentas, com tratamento de inclusões, atualizações e exclusões.</p>
+            <p><small>Power Automate · Integração · Testes</small></p>
+          </section>
+          <section class="Areadme-section">
+            <h3>Gestão de Experiência dos Usuários</h3>
+            <p>Estruturação de fluxos para coletar avaliações e registrar feedback dos usuários após a conclusão de atendimentos ou entregas.</p>
+            <p><small>Lecom · Formulários · Pesquisa de satisfação</small></p>
+          </section>
+          <section class="Areadme-section">
+            <h3>Digitalização de Processos de Recursos Humanos</h3>
+            <p>Modelagem de fluxo de solicitação de férias, considerando regras de datas, saldo e retorno.</p>
+            <p><small>BPMN · Lecom · Regras de negócio</small></p>
+          </section>
+          <section class="Areadme-section">
+            <h3>Governança de Plataformas de Inteligência Artificial</h3>
+            <p>Apoio à organização de espaços de trabalho e grupos de solicitantes e aprovadores em uma plataforma de IA.</p>
+            <p><small>IA generativa · Governança · Perfis de acesso</small></p>
+          </section>
+          <p><small>Experiências em projetos corporativos apresentadas de forma generalizada, preservando a confidencialidade das informações e das regras internas de negócio.</small></p>
+        `,
+      },
+    ],
+    [
       "EcoWay",
       {
-        index: "Projeto 001",
+        index: "Projeto 002",
         slug: "ecoway",
         title: "EcoWay",
         url: "https://ecoway-fly.onrender.com",
@@ -850,7 +913,7 @@ corepack pnpm run build</code></pre>
     [
       "Salute Studio Pilates",
       {
-        index: "Projeto 002",
+        index: "Projeto 003",
         slug: "salute",
         title: "Salute Studio Pilates",
         url: "https://salutestudiopilates.com/",
@@ -945,7 +1008,7 @@ corepack pnpm run build</code></pre>
     [
       "JoJo API",
       {
-        index: "Projeto 003",
+        index: "Projeto 004",
         slug: "jojo-api",
         title: "JoJo API",
         url: "https://meu-projeto-api-9onq.onrender.com/",
@@ -1010,96 +1073,6 @@ corepack pnpm run build</code></pre>
         `,
       },
     ],
-    [
-      "UniVerse",
-      {
-        index: "Projeto 004",
-        slug: "universe",
-        title: "UniVerse (em breve)",
-        url: "",
-        description:
-          "Sistema academico full-stack desenvolvido pela Cogni para gestao universitaria, com RBAC em 8 perfis, matriculas, notas, frequencia, horarios, documentos e paineis personalizados por papel.",
-        features: [
-          "Monorepo full-stack com apps web, api e pacote shared",
-          "Autenticacao JWT com refresh token em cookie HTTP-only",
-          "RBAC real no backend para 8 perfis de usuario",
-          "CRUD academico para alunos, professores, cursos, disciplinas, turmas e matriculas",
-          "Notas, frequencia, horarios e documentos academicos",
-          "Upload de anexos e fluxo de aprovacao/rejeicao com motivo",
-          "Paineis personalizados para aluno, professor, secretaria, coordenacao e admin",
-          "Seed realista com alunos, professores, cursos e dados academicos",
-        ],
-        tags: [
-          "React",
-          "Vite",
-          "Chakra UI",
-          "Bun",
-          "Elysia",
-          "Drizzle ORM",
-          "SQLite",
-          "RBAC",
-          "JWT",
-        ],
-        AreadmeHtml: `
-          <section class="Areadme-section">
-            <h3>UniVerse</h3>
-            <blockquote>Sistema de gestao academica universitaria inspirado em solucoes como TOTVS/Abaris, com arquitetura web moderna, leve e orientada a papeis.</blockquote>
-            <p>O UniVerse foi desenvolvido pela Cogni como um produto academico full-stack. A proposta e reunir o nucleo de uma universidade em uma experiencia unica: matriculas, turmas, notas, frequencia, horarios, documentos e paineis especificos para cada perfil.</p>
-          </section>
-          <section class="Areadme-section">
-            <h3>Stack</h3>
-            <div class="info-grid">
-              <span><b>Frontend</b> React, Vite, Chakra UI, React Router, TanStack Query, React Hook Form e Zod</span>
-              <span><b>Backend</b> Bun, Elysia, JWT e Drizzle ORM</span>
-              <span><b>Banco</b> SQLite em desenvolvimento, com PostgreSQL planejado para producao</span>
-              <span><b>Monorepo</b> apps/web, apps/api e packages/shared</span>
-            </div>
-          </section>
-          <section class="Areadme-section">
-            <h3>Recursos principais</h3>
-            <ul>
-              <li>Auth com access token e refresh token em cookie HTTP-only.</li>
-              <li>RBAC com Admin, Secretaria, Coordenacao, Professor, Aluno, Financeiro, Biblioteca e TI.</li>
-              <li>CRUD academico completo com listagens enriquecidas e filtros por busca.</li>
-              <li>Notas e frequencia lancadas pelo professor apenas nas proprias turmas.</li>
-              <li>Aluno acompanha boletim, frequencia, aulas e documentos em interface de cards.</li>
-              <li>Secretaria aprova ou rejeita documentos com motivo obrigatorio.</li>
-              <li>Sino de notificacoes no header para pendencias administrativas.</li>
-            </ul>
-          </section>
-          <section class="Areadme-section">
-            <h3>Arquitetura</h3>
-            <pre><code>UniversitySystem/
-├── apps/web/          # Frontend React
-├── apps/api/          # API Elysia + Drizzle
-└── packages/shared/   # Zod schemas, RBAC e constantes</code></pre>
-            <p>As permissoes ficam centralizadas no pacote compartilhado e tambem sao aplicadas no backend, evitando que aluno ou professor acessem dados fora do proprio escopo.</p>
-          </section>
-          <section class="Areadme-section">
-            <h3>Como rodar</h3>
-            <pre><code>cd UniversitySystem
-npm install
-npm run db:migrate
-npm run db:seed
-npm run dev:api
-npm run dev:web</code></pre>
-          </section>
-          <section class="Areadme-section">
-            <h3>Roadmap</h3>
-            <table>
-              <thead>
-                <tr><th>Fase</th><th>Modulos</th><th>Status</th></tr>
-              </thead>
-              <tbody>
-                <tr><td>1</td><td>Auth, RBAC e nucleo CRUD</td><td>Concluida</td></tr>
-                <tr><td>2</td><td>Notas, frequencia, horarios e documentos</td><td>Concluida</td></tr>
-                <tr><td>3</td><td>Financeiro, biblioteca, eventos, TCC e SSO</td><td>Pendente</td></tr>
-              </tbody>
-            </table>
-          </section>
-        `,
-      },
-    ],
   ]);
 
   function renderList(node, items) {
@@ -1131,6 +1104,7 @@ npm run dev:web</code></pre>
     descriptionNode.textContent = project.description;
     linkNode.href = project.url || "#";
     linkNode.hidden = !project.url;
+    linkNode.style.display = project.url ? "" : "none";
     renderList(featuresNode, project.features);
     renderList(tagsNode, project.tags);
     renderReadme(project);
@@ -1185,7 +1159,7 @@ function setupClickSparks() {
     const colors = ["#758741", "#a3b36b", "#4e5e2a", "#ffffff"];
 
     for (let i = 0; i < 10; i += 1) {
-      const particle = document.cAreateElement("span");
+      const particle = document.createElement("span");
       const angle = (Math.PI * 2 * i) / 10;
       const distance = 24 + Math.random() * 46;
 

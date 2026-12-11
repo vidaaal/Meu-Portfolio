@@ -1,7 +1,7 @@
 {
   "name": "portifolio-rafael-vidal",
   "version": "1.0.0",
-  "description": "Portfólio web de Rafael Vidal - Desenvolvedor Full Stack",
+  "description": "Portfólio de Rafael Vidal | Análise de Processos, BPMN e Automação",
   "main": "frontend/index.html",
   "scripts": {
     "dev": "cd frontend && python -m http.server 8000",
@@ -10,17 +10,17 @@
   },
   "keywords": [
     "portfólio",
-    "desenvolvedor",
-    "full-stack",
-    "react",
-    "node.js",
-    "python"
+    "análise de processos",
+    "BPMN",
+    "automação",
+    "Power Automate",
+    "Lecom"
   ],
   "author": "Rafael Vidal",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/vidaaal/portifolio.git"
+    "url": "git+https://github.com/vidaaal/Meu-Portfolio.git"
   },
-  "homepage": "https://rafaelvidal.vercel.app"
+  "homepage": "https://portfolio-rafaelbvidal.vercel.app/"
 }
