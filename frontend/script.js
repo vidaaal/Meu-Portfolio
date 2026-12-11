@@ -170,10 +170,12 @@ function moveSimToken(instant) {
   const flow = shape.closest('.sim-flow').getBoundingClientRect();
   const box = shape.getBoundingClientRect();
   const x = box.left + box.width / 2 - flow.left;
-  if (motion && !instant) gsap.to(sim.token, { x, duration: .8, ease: 'expo.inOut' });
-  else if (hasGsap) gsap.set(sim.token, { x });
-  else sim.token.style.transform = `translateX(${x}px)`;
+  const y = box.top + box.height / 2 - flow.top;
+  if (motion && !instant) gsap.to(sim.token, { x, y, duration: .8, ease: 'expo.inOut' });
+  else if (hasGsap) gsap.set(sim.token, { x, y });
+  else sim.token.style.transform = `translate(${x}px, ${y}px)`;
 }
+window.addEventListener('resize', () => moveSimToken(true));
 
 function renderSim(returned = false) {
   const st = sim.states[sim.state];

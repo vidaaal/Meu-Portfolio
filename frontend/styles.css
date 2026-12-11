@@ -315,7 +315,7 @@ main > section.inverse { background: var(--surface); }
 .sim-step.is-done .sim-shape { background: var(--surface); border-color: var(--fg); }
 .sim-step.is-active .sim-shape { border-color: var(--accent); }
 .sim-step.is-active .sim-name { color: var(--accent); }
-.sim-token { position: absolute; left: 0; top: 32px; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 6px rgba(200, 169, 110, .16); z-index: 2; }
+.sim-token { position: absolute; left: 0; top: 0; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 6px rgba(200, 169, 110, .16); z-index: 2; }
 .sim-panel { display: grid; grid-template-columns: 10rem 1fr auto; gap: 2rem; align-items: center; padding-top: 1.6rem; border-top: 1px solid var(--line); }
 .sim-phase { font-family: var(--display); font-size: var(--step--1); letter-spacing: .06em; color: var(--accent); }
 .sim-text { font-family: var(--display); font-weight: 300; font-size: var(--step-1); line-height: 1.3; max-width: 40ch; }
@@ -404,14 +404,13 @@ main > section.inverse { background: var(--surface); }
 @media (max-width: 700px) {
   .bar { background: var(--bg); padding-block: .5rem; border-bottom: 1px solid var(--line); }
   .flowbar { bottom: .7rem; }
-  .sim-flow { grid-template-columns: 1fr; gap: 1.2rem; justify-items: start; }
-  .sim-flow::before { left: 52px; right: auto; top: 30px; bottom: 30px; width: 1px; height: auto; }
-  .sim-step { grid-template-columns: 104px 1fr; justify-items: center; align-items: center; text-align: left; }
-  .sim-step .sim-name { justify-self: start; }
+  .sim-flow { grid-template-columns: 1fr; gap: 1.4rem; justify-items: center; }
+  .sim-flow::before { left: 50%; right: auto; top: 24px; bottom: 40px; width: 1px; height: auto; }
+  .sim-step { grid-template-columns: 1fr; justify-items: center; gap: .45rem; text-align: center; }
+  .sim-name { position: relative; z-index: 1; padding: 0 .5rem; background: var(--bg); }
   .sim-shape { width: 48px; height: 48px; }
   .sim-task { width: 78px; }
-  .sim-gate { width: 36px; height: 36px; margin: 6px 0; }
-  .sim-token { display: none; }
+  .sim-gate { width: 34px; height: 34px; margin: 7px 0; }
   .tool-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .tool { min-height: 9.5rem; padding: 1.1rem; }
   .foot span { margin-left: 0; width: 100%; }
