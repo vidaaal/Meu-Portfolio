@@ -1,909 +1,311 @@
 <!doctype html>
-<html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Portfólio de Rafael Vidal, desenvolvedor Full Stack focado em aplicações web, APIs, interfaces modernas e sistemas inteligentes."
-    />
-    <title>Rafael Vidal | Desenvolvedor</title>
-    <link rel="icon" type="image/png" href="assets/icon.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preconnect" href="https://cdn.jsdelivr.net" />
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
-    <link rel="preconnect" href="https://unpkg.com" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@300;400;500;600&family=Inspiration&family=Instrument+Sans:wght@400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&family=Red+Hat+Mono:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css?v=universe-project" />
-  </head>
-  <body>
-    <div class="grain" aria-hidden="true"></div>
-    <div class="spotlight" aria-hidden="true"></div>
-    <div class="cursor-dot" aria-hidden="true"></div>
-    <div class="cursor-ring" aria-hidden="true"></div>
+<html lang="pt-BR" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12110e">
+  <meta name="description" content="rafael vidal, aprendiz de ti na eucatex e estudante de análise e desenvolvimento de sistemas no ceunsp. modelagem bpmn, regras de negócio e automação na lecom.">
+  <meta property="og:title" content="rafael vidal — processos em movimento">
+  <meta property="og:description" content="modelagem bpmn, regras de negócio e automação empresarial.">
+  <meta property="og:type" content="website">
+  <title>rafael vidal — processos em movimento</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="assets/vendor/gsap.min.js" defer></script>
+  <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="assets/vendor/ScrollSmoother.min.js" defer></script>
+  <script src="assets/vendor/SplitText.min.js" defer></script>
+  <script src="assets/vendor/ScrambleTextPlugin.min.js" defer></script>
+  <script src="assets/vendor/CustomEase.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#sobre">ir para o conteúdo</a>
 
-    <header class="site-header">
-      <nav class="nav-links" aria-label="Navegacao principal">
-        <a href="#inicio">Início</a>
-        <a href="#sobre">Sobre</a>
-        <a href="#tecnologias">Tecnologias</a>
-        <a href="#projetos">Projetos</a>
-        <a href="#experiencia-formacao">Experiência</a>
-        <a href="#contato">Contato</a>
-      </nav>
-    </header>
+  <header class="bar">
+    <a class="bar-mark" href="#inicio" aria-label="rafael vidal, voltar ao início">rv</a>
+    <p class="bar-now" aria-live="polite"><span id="now-label">início</span></p>
+    <button class="bar-menu" type="button" aria-expanded="false" aria-controls="menu">menu</button>
+  </header>
 
-    <main>
-      <section class="hero" id="inicio">
-        <canvas class="hero-3d" data-hero-3d aria-hidden="true"></canvas>
-        <div class="hero-copy">
-          <p class="eyebrow">Desenvolvedor Full Stack / Brasil</p>
-          <h1>Rafael<br /><span class="hero-signature">VidaL</span></h1>
-          <div class="hero-actions">
-            <span class="hero-summary"
-              >Desenvolvendo aplicações modernas, APIs, automações e interfaces
-              digitais com foco em aprendizado constante, performance, clareza
-              visual e experiências reais de uso.</span
-            >
-            <div class="hero-buttons">
-              <a class="button primary" href="#contato"
-                ><span class="button-label">Fale Comigo</span></a
-              >
-              <a class="button secondary" href="#projetos">
-                <span class="button-label">Ver trabalhos</span>
-              </a>
-            </div>
+  <dialog id="menu" class="menu" aria-label="capítulos">
+    <div class="menu-head">
+      <span>capítulos</span>
+      <button class="menu-close" type="button">fechar</button>
+    </div>
+    <nav class="menu-list" aria-label="capítulos do portfólio">
+      <a href="#inicio">início</a>
+      <a href="#sobre">sobre</a>
+      <a href="#atuacao">atuação</a>
+      <a href="#metodo">método</a>
+      <a href="#cases">cases</a>
+      <a href="#laboratorio">laboratório</a>
+      <a href="#trajetoria">trajetória</a>
+      <a href="#ferramentas">ferramentas</a>
+      <a href="#contato">contato</a>
+    </nav>
+  </dialog>
+
+  <div id="smooth-wrapper">
+    <div id="smooth-content">
+      <main>
+
+        <section id="inicio" class="hero" data-label="início" aria-labelledby="hero-title">
+          <h1 id="hero-title" class="hero-name" aria-label="rafael vidal">
+            <span class="fit-line hero-first" data-fit aria-hidden="true">rafael</span>
+            <span class="fit-line hero-last" data-fit aria-hidden="true">vidal</span>
+          </h1>
+          <div class="hero-foot">
+            <p class="hero-role">processos<br>em movimento</p>
+            <p class="hero-text">atuo na análise de negócios e automação de processos, transformando necessidades corporativas em soluções digitais por meio da modelagem bpmn, integração de sistemas e plataformas bpm.</p>
+            <a class="hero-cta link-draw" href="#cases">ver os cases</a>
           </div>
-        </div>
+        </section>
 
-        <aside class="hero-card" aria-label="Resumo profissional">
-          <img
-            src="assets/profile.png"
-            alt="Retrato editorial de um desenvolvedor em ambiente de trabalho"
-            fetchpriority="high"
-            decoding="async"
-          />
-          <div class="hero-card-info">
-            <span>Disponível para projetos</span>
-            <strong id="local-time">São Paulo, --:--</strong>
-          </div>
-        </aside>
-
-        <div class="hero-ticker" aria-label="Tecnologias em destaque">
-          <span class="hero-ticker-label">Stack</span>
-          <div class="hero-ticker-window">
-            <div class="hero-ticker-track">
-              <span>React</span>
-              <span>Node.js</span>
-              <span>TypeScript</span>
-              <span>Python</span>
-              <span>FastAPI</span>
-              <span>Flask</span>
-              <span>SQLite</span>
-              <span>Lecom</span>
-              <span>Figma</span>
-              <span>Automações</span>
-              <span aria-hidden="true">React</span>
-              <span aria-hidden="true">Node.js</span>
-              <span aria-hidden="true">TypeScript</span>
-              <span aria-hidden="true">Python</span>
-              <span aria-hidden="true">FastAPI</span>
-              <span aria-hidden="true">Flask</span>
-              <span aria-hidden="true">SQLite</span>
-              <span aria-hidden="true">Lecom</span>
-              <span aria-hidden="true">Figma</span>
-              <span aria-hidden="true">Automações</span>
-            </div>
-          </div>
-          <span class="hero-ticker-label hero-ticker-role">Role</span>
-        </div>
-      </section>
-
-      <section class="section intro" id="sobre">
-        <div
-          class="section-3d"
-          data-section-3d="intro"
-          aria-hidden="true"
-        ></div>
-        <div class="section-body about-layout">
-          <div class="about-copy">
-            <div class="about-heading-row">
-              <div class="section-label">
-                <span>01</span>
-                <p>Sobre</p>
-              </div>
-              <p class="about-kicker">Quem está por trás</p>
-            </div>
-            <h2 class="explicacao">
-              Desenvolvedor<br />
-              em&nbsp;Evolução<br />
-              <span>Unindo código, Lógica e Design.</span>
+        <section id="sobre" class="about inverse" data-label="sobre" aria-labelledby="about-title">
+          <div class="wrap">
+            <h2 id="about-title" class="statement">
+              <span class="statement-part st-1">todo processo começa com uma pergunta.</span>
+              <span class="statement-part st-2">como fazemos isso hoje?<br>e como dá pra fazer melhor?</span>
+              <span class="statement-part st-3">é essa curiosidade que me levou da programação para a análise de negócios.</span>
             </h2>
-            <p class="about-subtitle">
-              Código limpo, interfaces com presença e sistemas que saem do papel
-              com clareza.
-            </p>
-            <div class="about-text">
-              <p class="about-casad">
-                Sou o Rafael Vidal, desenvolvedor em formação e uma pessoa que
-                gosta de entender como as coisas funcionam por trás da tela.
-                Tenho interesse por tecnologia, design, organização de sistemas
-                e por transformar ideias meio soltas em algo que alguém consiga
-                usar de verdade.
-              </p>
-              <p>
-                Meu primeiro contato com lógica foi ainda novinho, na escola,
-                mexendo com <span class="about-accent">Scratch</span>, brincando
-                com os <span class="about-accent">wireds</span> do
-                <span class="about-accent">Habbo Hotel</span> e fazendo
-                circuitos de <span class="about-accent">redstone</span> no
-                <span class="about-accent">Minecraft</span>. Eu não chamava
-                aquilo de programação, mas já era a ideia de montar regras,
-                testar comportamentos e ver uma coisa acontecendo por causa do
-                que eu tinha criado.
-              </p>
-              <p>
-                Mais tarde, comecei a programar de verdade pelo
-                <span class="about-accent">SENAI</span>, por conta da
-                implementação do novo ensino médio. A escola precisava escolher
-                um curso técnico e, por votação, ADS foi o caminho escolhido.
-                Entrei meio sem saber onde isso ia dar e acabei encontrando
-                <span class="about-accent"
-                  >uma área que me prendeu de verdade</span
-                >.
-              </p>
-              <p>
-                Desde então, fui transformando estudo em projetos reais. Hoje
-                construo <span class="about-accent">aplicações web</span>,
-                <span class="about-accent">APIs</span>,
-                <span class="about-accent">automações</span> e
-                <span class="about-accent">experiências digitais</span>, sempre
-                tentando juntar <span class="about-accent">produto</span>,
-                <span class="about-accent">design</span> e
-                <span class="about-accent">engenharia</span> para criar soluções
-                que funcionem bem para quem vai usar.
-              </p>
-              <p>
-                Meu foco atual é crescer como desenvolvedor full stack. Meus
-                projetos passam por <span class="about-accent">React</span>,
-                <span class="about-accent">JavaScript</span>,
-                <span class="about-accent">Python</span>,
-                <span class="about-accent">Flask</span>,
-                <span class="about-accent">FastAPI</span>,
-                <span class="about-accent">SQLite</span>,
-                <span class="about-accent">integrações externas</span>,
-                <span class="about-accent">autenticação</span>,
-                <span class="about-accent">dados</span> e uma
-                <span class="about-accent">camada visual bem cuidada</span>.
-              </p>
-            </div>
-            <p class="about-emphasis">
-              Mais do que escrever código, eu gosto de construir um produto com
-              intenção.
-            </p>
-            <div class="about-signature">
-              <strong>Rafael VidaL</strong>
-              <span
-                >Rafael Vidal<br />Desenvolvedor full stack em formação</span
-              >
+          </div>
+          <div class="wrap about-grid">
+            <div class="about-copy">
+              <h3 class="about-hello">prazer, rafael.</h3>
+              <p>estudo análise e desenvolvimento de sistemas no ceunsp e sou aprendiz de ti na eucatex, na área de inovação e transformação.</p>
+              <p>hoje desenho fluxos na lecom com bpmn, formulários, validações e etapas de aprovação, acompanho testes e homologação e crio automações com power automate. gosto de entender onde uma solicitação começa, quem participa dela e como o caminho pode ficar mais claro.</p>
+              <p>a base em tecnologia me ajuda a ligar o entendimento do processo à construção da solução. este site reúne estudos, experiências e o que ainda quero aprender.</p>
             </div>
           </div>
-          <aside
-            class="about-profile"
-            aria-label="Informações sobre Rafael Vidal"
-          >
-            <div class="about-photo">
-              <span class="about-status">Disponível para projetos</span>
-              <img
-                src="assets/profile.png"
-                alt="Retrato de Rafael Vidal"
-                loading="lazy"
-                decoding="async"
-              />
-              <div class="about-photo-footer">
-                <span>Rafael Vidal / 2026</span>
-                <span>BR</span>
-              </div>
-            </div>
-            <dl class="about-facts">
-              <div>
-                <dt>Area</dt>
-                <dd>Full Stack</dd>
-              </div>
-              <div>
-                <dt>Foco</dt>
-                <dd>Web, APIs e automações</dd>
-              </div>
-              <div>
-                <dt>Stack</dt>
-                <dd>React / Python / Flask / FastAPI</dd>
-              </div>
-              <div>
-                <dt>Email</dt>
-                <dd>vidalrafaelbaldoni@gmail.com</dd>
-              </div>
-            </dl>
-            <a class="about-mail" href="mailto:vidalrafaelbaldoni@gmail.com"
-              >Enviar mensagem</a
-            >
-          </aside>
-        </div>
-      </section>
+        </section>
 
-      <section class="section stack" id="tecnologias">
-        <div
-          class="section-3d"
-          data-section-3d="stack"
-          aria-hidden="true"
-        ></div>
-        <div class="section-label">
-          <span>02</span>
-          <p>Tecnologias</p>
-        </div>
-        <div class="section-body tech-stack-content">
-          <div class="tech-heading">
-            <p class="eyebrow">Ferramentas</p>
-            <h2>Habilidades Técnicas</h2>
-            <p class="mono-phrase">
-              Tecnologias que uso para desenvolver aplicações web, APIs,
-              interfaces modernas, automacoes, dashboards e protótipos SaaS.
-            </p>
+        <section id="atuacao" class="practice" data-label="atuação" aria-labelledby="practice-title">
+          <div class="wrap">
+            <div class="practice-head">
+              <h2 id="practice-title" class="title">o que eu faço</h2>
+              <p>da compreensão das necessidades de negócio à implantação e evolução de processos digitais.</p>
+            </div>
+            <ol class="practice-list">
+              <li class="practice-item">
+                <h3 class="practice-name">análise de negócios e processos</h3>
+                <p class="practice-text">levantamento de requisitos junto às áreas de negócio, identificação de oportunidades de melhoria, análise de regras de negócio e modelagem de processos em bpmn 2.0.</p>
+                <ul class="practice-tags"><li>requisitos</li><li>bpmn 2.0</li><li>regras de negócio</li></ul>
+              </li>
+              <li class="practice-item">
+                <h3 class="practice-name">digitalização e automação</h3>
+                <p class="practice-text">desenvolvimento de soluções em plataformas bpm, estruturando workflows, formulários dinâmicos, regras condicionais, fluxos de aprovação e integrações entre sistemas.</p>
+                <ul class="practice-tags"><li>lecom</li><li>power automate</li><li>integrações</li></ul>
+              </li>
+              <li class="practice-item">
+                <h3 class="practice-name">implantação e melhoria contínua</h3>
+                <p class="practice-text">realização de testes funcionais, acompanhamento de homologações, documentação, sustentação de processos e implementação de melhorias conforme as necessidades dos usuários.</p>
+                <ul class="practice-tags"><li>homologação</li><li>sustentação</li><li>documentação</li></ul>
+              </li>
+            </ol>
           </div>
-          <div class="tech-icon-grid">
-            <article class="tech-card">
-              <img
-                decoding="async"
-                loading="lazy"
-                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"
-                alt=""
-              />
-              <span>Java</span>
-            </article>
-            <article class="tech-card">
-              <img
-                decoding="async"
-                loading="lazy"
-                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"
-                alt=""
-              />
-              <span>TypeScript</span>
-            </article>
-            <article class="tech-card">
-              <img
-                decoding="async"
-                loading="lazy"
-                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
-                alt=""
-              />
-              <span>Python</span>
-            </article>
-            <article class="tech-card">
-              <img
-                decoding="async"
-                loading="lazy"
-                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
-                alt=""
-              />
-              <span>React</span>
-            </article>
-            <article class="tech-card">
-              <img
-                decoding="async"
-                loading="lazy"
-                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"
-                alt=""
-              />
-              <span>Node.js</span>
-            </article>
-            <article class="tech-card">
-              <img
-                decoding="async"
-                loading="lazy"
-                class="tech-logo-invert"
-                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg"
-                alt=""
-              />
-              <span>Express.js</span>
-            </article>
-            <article class="tech-card">
-              <img
-                decoding="async"
-                loading="lazy"
-                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg"
-                alt=""
-              />
-              <span>SQLite</span>
-            </article>
-            <article class="tech-card">
-              <img
-                decoding="async"
-                loading="lazy"
-                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"
-                alt=""
-              />
-              <span>MySQL</span>
-            </article>
-            <article class="tech-card">
-              <img
-                decoding="async"
-                loading="lazy"
-                src="https://conjecto.com.br/wp-content/uploads/2023/06/logo_lecom_COLORIDO_RGB-1.png"
-                alt=""
-              />
-              <span>Lecom</span>
-            </article>
-            <article class="tech-card">
-              <img
-                decoding="async"
-                loading="lazy"
-                class="tech-logo-invert"
-                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"
-                alt=""
-              />
-              <span>GitHub</span>
-            </article>
-            <article class="tech-card tech-card-fastapi">
-              <img
-                decoding="async"
-                loading="lazy"
-                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg"
-                alt=""
-              />
-              <span>FastAPI</span>
-            </article>
-            <article class="tech-card tech-card-flask">
-              <img
-                decoding="async"
-                loading="lazy"
-                class="tech-logo-invert"
-                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg"
-                alt=""
-              />
-              <span>Flask</span>
-            </article>
+        </section>
+
+        <section id="metodo" class="method" data-label="método" aria-labelledby="method-title">
+          <h2 id="method-title" class="sr-only">da demanda à solução, em cinco movimentos</h2>
+          <div class="method-pin">
+            <div class="method-track">
+              <article class="verb">
+                <h3 class="verb-word">entender</h3>
+                <p>compreender as necessidades do negócio, levantar requisitos e identificar oportunidades de melhoria antes de propor qualquer solução.</p>
+              </article>
+              <article class="verb">
+                <h3 class="verb-word">modelar</h3>
+                <p>traduzir requisitos e regras de negócio em processos estruturados, utilizando bpmn para representar atividades, responsabilidades e decisões.</p>
+              </article>
+              <article class="verb">
+                <h3 class="verb-word">validar</h3>
+                <p>alinhar o processo com as áreas envolvidas, avaliar cenários de execução e garantir a aderência do modelo às necessidades do negócio.</p>
+              </article>
+              <article class="verb">
+                <h3 class="verb-word">automatizar</h3>
+                <p>transformar processos modelados em soluções digitais funcionais, por meio de workflows, formulários, regras condicionais e integrações.</p>
+              </article>
+              <article class="verb">
+                <h3 class="verb-word">evoluir</h3>
+                <p>acompanhar a operação, identificar oportunidades de melhoria e aprimorar continuamente os processos conforme as necessidades dos usuários.</p>
+              </article>
+            </div>
           </div>
-          <p class="tech-note mono-phrase">
-            Também estudo arquitetura de software, engenharia de APIs e
-            segurança de aplicações.
-          </p>
-        </div>
-      </section>
+        </section>
 
-      <section class="section projects" id="projetos">
-        <div
-          class="section-3d"
-          data-section-3d="projects"
-          aria-hidden="true"
-        ></div>
-        <div class="section-label">
-          <span>03</span>
-          <p>Projetos</p>
-        </div>
-        <div class="project-heading">
-          <p class="eyebrow">Portfolio</p>
-          <h2>Meus Projetos</h2>
-          <p class="mono-phrase">
-            Experimentos, estudos e entregas reais onde transformo lógica,
-            interface e backend em produto.
-          </p>
-        </div>
-        <div class="project-list">
-          <article class="project featured">
-            <figure class="project-preview">
-              <img
-                decoding="async"
-                loading="lazy"
-                src="assets/landingecoway.png"
-                alt="Preview do site EcoWay"
-              />
-            </figure>
-            <div>
-              <span class="project-index">001</span>
-              <h3>EcoWay</h3>
+        <section id="cases" class="cases inverse" data-label="cases" aria-labelledby="cases-title">
+          <div class="wrap">
+            <div class="cases-head">
+              <h2 id="cases-title" class="title">processos reais</h2>
+              <p>fluxos em que venho trabalhando na lecom. cada relato mostra o propósito e a estrutura geral, sem dados ou detalhes internos da empresa.</p>
             </div>
-            <p>
-              Projeto acadêmico da Facens para UPX III: plataforma para rotas de
-              veículos elétricos com autonomia inteligente, estações
-              compatíveis, planejamento seguro e APIs externas.
-            </p>
-            <ul>
-              <li>React</li>
-              <li>Flask</li>
-              <li>SQLite</li>
-              <li>OpenRouteService</li>
-            </ul>
-          </article>
-          <article class="project">
-            <figure class="project-preview">
-              <img
-                decoding="async"
-                loading="lazy"
-                src="assets/landingsalute.png"
-                alt="Preview do site Salute Studio Pilates"
-              />
-            </figure>
-            <div>
-              <span class="project-index">002</span>
-              <h3>Salute Studio Pilates</h3>
-            </div>
-            <p>
-              Site institucional para estúdio de pilates em Salto, com
-              apresentação do espaço, diferenciais, localização e chamada direta
-              para agendamento da primeira aula.
-            </p>
-            <ul>
-              <li>Site institucional</li>
-              <li>UX/UI</li>
-              <li>Responsivo</li>
-              <li>WhatsApp</li>
-            </ul>
-          </article>
-          <article class="project">
-            <figure class="project-preview">
-              <img
-                decoding="async"
-                loading="lazy"
-                src="assets/jojolanding.png"
-                alt="Preview do JoJo API"
-              />
-            </figure>
-            <div>
-              <span class="project-index">003</span>
-              <h3>JoJo API</h3>
-            </div>
-            <p>
-              API de personagens de JoJo's Bizarre Adventure, utilizando dados
-              da API do JoJo
-            </p>
-            <ul>
-              <li>FASTAPI</li>
-              <li>PYTHON</li>
-              <li>SQLITE</li>
-              <li>JAVASCRIPT</li>
-              <li>API REST</li>
-              <li>SWAGGER</li>
-            </ul>
-          </article>
-          <article class="project" data-project="UniVerse">
-            <figure class="project-preview universe-preview">
-              <img
-                decoding="async"
-                loading="lazy"
-                src="assets/seila.png"
-                alt="Banner do projeto UniVerse"
-              />
-            </figure>
-            <div>
-              <span class="project-index">004</span>
-              <h3>UniVerse <span class="project-soon">(em breve)</span></h3>
-            </div>
-            <p>
-              Sistema academico full-stack desenvolvido pela Cogni, com RBAC em
-              8 perfis, matriculas, notas, frequencia, horarios e documentos.
-            </p>
-            <ul>
-              <li>React</li>
-              <li>Bun/Elysia</li>
-              <li>Drizzle</li>
-              <li>RBAC</li>
-              <li>SQLite</li>
-            </ul>
-          </article>
-        </div>
-      </section>
-
-      <section class="section career" id="experiencia-formacao">
-        <div
-          class="section-3d"
-          data-section-3d="career"
-          aria-hidden="true"
-        ></div>
-        <div class="section-label">
-          <span>04</span>
-          <p>Experiência</p>
-        </div>
-        <div class="career-content">
-          <div class="career-heading">
-            <p class="career-kicker">Carreira</p>
-            <h2>Experiência &<br />Formação Acadêmica</h2>
-            <p class="mono-phrase">
-              Cada etapa da minha formação fortaleceu minha visão sobre
-              tecnologia, produto e desenvolvimento de soluções úteis.
-            </p>
-          </div>
-
-          <div class="career-grid">
-            <article class="career-card career-featured">
-              <div class="career-logo is-hidden-legacy">
-                <img
-                  decoding="async"
-                  loading="lazy"
-                  src="https://yt3.googleusercontent.com/ytc/AIdro_kbVds4kiNao9ArAeElldk34MaPAgLhVRlF6CzFAaTLhog=s900-c-k-c0x00ffffff-no-rj"
-                  alt="Logo Eucatex"
-                />
-              </div>
-              <div>
-                <span class="career-type">Experiência</span>
-                <div class="career-title-row">
-                  <span class="career-inline-logo">
-                    <img
-                      decoding="async"
-                      loading="lazy"
-                      src="https://d1yjjnpx0p53s8.cloudfront.net/styles/logo-thumbnail/s3/062018/untitled-1_88.png?8CIHF3f02WICaqRqI2YQo3VXd2bue024&itok=3cT0EdK3"
-                      alt="Eucatex"
-                    />
-                  </span>
-                  <h3>Jovem Aprendiz de TI</h3>
+            <ul class="case-list">
+              <li class="case">
+                <button class="case-toggle" type="button" aria-expanded="false" aria-controls="case-1">
+                  <span class="case-title">gestão de frota</span>
+                  <span class="case-meta">implantação e sustentação</span>
+                  <span class="case-plus" aria-hidden="true"></span>
+                </button>
+                <div class="case-body" id="case-1" hidden>
+                  <p>atuação na digitalização de processos de gestão de veículos corporativos, envolvendo desenvolvimento de formulários, validações, automações e integração de dados.</p>
+                  <ul class="case-tags" aria-label="ferramentas e temas"><li>lecom</li><li>bpmn</li><li>integrações</li></ul>
                 </div>
-                <p>Eucatex · Aprendiz</p>
-                <small class="career-period"
-                  >mar de 2026 - o momento · Salto, São Paulo · No local</small
-                >
-              </div>
-            </article>
-
-            <article class="career-card">
-              <div class="career-logo is-hidden-legacy">
-                <img
-                  decoding="async"
-                  loading="lazy"
-                  src="https://encrypted-tbn0.gstatic.com/imagesq=tbn:ANd9GcSy-10XrhxkxduW8nAFLVEoufPI1kr83IhqqA&s"
-                  alt="Logo Facens"
-                />
-              </div>
-              <div>
-                <span class="career-type">Formação acadêmica</span>
-                <div class="career-title-row">
-                  <span class="career-inline-logo">
-                    <img
-                      decoding="async"
-                      loading="lazy"
-                      src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy-10XrhxkxduW8nAFLVEoufPI1kr83IhqqA&s"
-                      alt="Facens"
-                    />
-                  </span>
-                  <h3>Centro Universitário Facens</h3>
+              </li>
+              <li class="case">
+                <button class="case-toggle" type="button" aria-expanded="false" aria-controls="case-2">
+                  <span class="case-title">solicitação de investimentos</span>
+                  <span class="case-meta">implantação e sustentação</span>
+                  <span class="case-plus" aria-hidden="true"></span>
+                </button>
+                <div class="case-body" id="case-2" hidden>
+                  <p>atuação na estruturação e evolução de workflows voltados à gestão de investimentos, contemplando regras de negócio, fluxos de aprovação e automações.</p>
+                  <ul class="case-tags" aria-label="ferramentas e temas"><li>lecom</li><li>bpmn</li><li>workflow</li></ul>
                 </div>
-                <p>
-                  Curso Superior de Tecnologia (CST), Análise e Desenvolvimento
-                  de Sistemas
-                </p>
-                <small class="career-period">mar de 2025 - o momento</small>
-              </div>
-            </article>
-
-            <article class="career-card">
-              <div class="career-logo is-hidden-legacy">
-                <img
-                  decoding="async"
-                  loading="lazy"
-                  src="https://media.licdn.com/dms/image/v2/D4D0BAQFjJ25k3vfVqg/company-logo_200_200/B4DZfmIJaqH4AI-/0/1751912585256/senaisp_pirituba_logoe=2147483647&v=beta&t=HhDJQSsQ7WhpKGGOgKo_4yYN8_iK3nNpCvxh7rgK29E"
-                  alt="Logo SENAI"
-                />
-              </div>
-              <div>
-                <span class="career-type">Formação técnica</span>
-                <div class="career-title-row">
-                  <span class="career-inline-logo">
-                    <img
-                      decoding="async"
-                      loading="lazy"
-                      src="https://proeducador.sp.senai.br/site/icons/logo-small.png"
-                      alt="SENAI"
-                    />
-                  </span>
-                  <h3>SENAI "Italo Bologna" - Itu/SP</h3>
+              </li>
+              <li class="case">
+                <button class="case-toggle" type="button" aria-expanded="false" aria-controls="case-3">
+                  <span class="case-title">acesso à rede e sistemas</span>
+                  <span class="case-meta">processos e indicadores</span>
+                  <span class="case-plus" aria-hidden="true"></span>
+                </button>
+                <div class="case-body" id="case-3" hidden>
+                  <p>atuação na padronização de processos de concessão de acessos corporativos, com foco em organização, rastreabilidade e acompanhamento de solicitações.</p>
+                  <ul class="case-tags" aria-label="ferramentas e temas"><li>lecom</li><li>bpmn</li><li>governança de ti</li></ul>
                 </div>
-                <p>Curso Técnico em Análise e Desenvolvimento de Sistemas</p>
-                <small class="career-period"
-                  >jan de 2023 - dez de 2024 · Curso técnico com C.H. de 1200
-                  horas</small
-                >
+              </li>
+              <li class="case">
+                <button class="case-toggle" type="button" aria-expanded="false" aria-controls="case-4">
+                  <span class="case-title">itens para exportação</span>
+                  <span class="case-meta">modelagem e validação</span>
+                  <span class="case-plus" aria-hidden="true"></span>
+                </button>
+                <div class="case-body" id="case-4" hidden>
+                  <p>estruturação de processos industriais envolvendo diferentes áreas de negócio, com foco na padronização de informações, validações e automatização de atividades.</p>
+                  <ul class="case-tags" aria-label="ferramentas e temas"><li>lecom</li><li>bpmn</li><li>regras de negócio</li></ul>
+                </div>
+              </li>
+              <li class="case">
+                <button class="case-toggle" type="button" aria-expanded="false" aria-controls="case-5">
+                  <span class="case-title">cadastro de kits porta</span>
+                  <span class="case-meta">implantação e sustentação</span>
+                  <span class="case-plus" aria-hidden="true"></span>
+                </button>
+                <div class="case-body" id="case-5" hidden>
+                  <p>atuação na digitalização de processos de cadastro de produtos, contemplando formulários estruturados, regras de negócio e fluxos de validação.</p>
+                  <ul class="case-tags" aria-label="ferramentas e temas"><li>lecom</li><li>bpmn</li><li>automação</li></ul>
+                </div>
+              </li>
+              <li class="case">
+                <button class="case-toggle" type="button" aria-expanded="false" aria-controls="case-6">
+                  <span class="case-title">ponto em serviço externo</span>
+                  <span class="case-meta">implantação e evolução</span>
+                  <span class="case-plus" aria-hidden="true"></span>
+                </button>
+                <div class="case-body" id="case-6" hidden>
+                  <p>atuação na digitalização de rotinas administrativas relacionadas ao registro de atividades externas, visando padronização, rastreabilidade e eficiência operacional.</p>
+                  <ul class="case-tags" aria-label="ferramentas e temas"><li>lecom</li><li>bpmn</li><li>processos administrativos</li></ul>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <section id="laboratorio" class="lab" data-label="laboratório" aria-labelledby="lab-title">
+          <div class="wrap">
+            <div class="lab-head">
+              <h2 id="lab-title" class="title">aprender fazendo</h2>
+              <p>uma solicitação de mentira, dois caminhos possíveis. clique e acompanhe o token pelo fluxo. é uma simulação didática, não um processo da empresa.</p>
+            </div>
+            <div class="sim">
+              <ol class="sim-flow" aria-label="etapas da simulação">
+                <li class="sim-step is-active" data-step><span class="sim-shape sim-circle"></span><span class="sim-name">início</span></li>
+                <li class="sim-step" data-step><span class="sim-shape sim-task"></span><span class="sim-name">solicitar</span></li>
+                <li class="sim-step" data-step><span class="sim-shape sim-task"></span><span class="sim-name">avaliar</span></li>
+                <li class="sim-step" data-step><span class="sim-shape sim-gate"></span><span class="sim-name">aprovado?</span></li>
+                <li class="sim-step" data-step><span class="sim-shape sim-end"></span><span class="sim-name">resultado</span></li>
+                <span class="sim-token" aria-hidden="true"></span>
+              </ol>
+              <div class="sim-panel">
+                <p class="sim-phase" id="sim-phase">etapa 1 de 5</p>
+                <p class="sim-text" id="sim-text" aria-live="polite">inicie uma solicitação simulada para acompanhar o caminho dela.</p>
+                <div class="sim-actions">
+                  <button class="btn btn-solid" type="button" id="sim-next">iniciar solicitação</button>
+                  <button class="btn btn-line" type="button" id="sim-return" hidden>devolver para ajustes</button>
+                  <button class="btn-text link-draw" type="button" id="sim-reset">reiniciar</button>
+                </div>
               </div>
-            </article>
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <section class="section experience" id="estudos">
-        <div
-          class="section-3d"
-          data-section-3d="experience"
-          aria-hidden="true"
-        ></div>
-        <div class="section-label">
-          <span>05</span>
-          <p>Estudos</p>
-        </div>
-        <div class="timeline">
-          <article>
-            <span>Agora</span>
-            <h3>Agentes e Engenharia de IA</h3>
-            <p>
-              Estudo de agentes inteligentes, automacoes, fluxos com IA (N8N,
-              Make) e integracao de modelos em sistemas reais.
-            </p>
-          </article>
-          <article>
-            <span>Backend</span>
-            <h3>APIs, Node.js e Express</h3>
-            <p>
-              Aprofundamento em APIs escalaveis, padroes de backend,
-              autenticacao e integracoes.
-            </p>
-          </article>
-          <article>
-            <span>Processos</span>
-            <h3>BPM e Automacoes</h3>
-            <p>
-              Estudo e pratica com formularios, fluxos de aprovacao, regras de
-              negocio e automacoes em processos corporativos.
-            </p>
-          </article>
-        </div>
-      </section>
-      <section class="section connect" id="contato">
-        <div class="section-label">
-          <span>06</span>
-          <p>Contato</p>
-        </div>
-        <div class="connect-layout">
-          <div class="connect-copy">
-            <p class="connect-status">Seu projeto pode começar aqui!</p>
-            <h2>Tem alguma ideia na<br /><span>sua mente?</span></h2>
-            <p>
-              Aberto para projetos, parcerias e ideias que precisem virar algo
-              real. Trabalho com interfaces, APIs e sistemas web com foco em
-              visual, lógica e experiência de uso.
-            </p>
-            <a
-              class="connect-cta"
-              href="https://wa.me/5512991667478"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <span class="connect-cta-icon" aria-hidden="true">
-                <img
-                  decoding="async"
-                  loading="lazy"
-                  src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/whatsapp.svg"
-                  alt=""
-                />
-              </span>
-              WhatsApp direto
-            </a>
+        <section id="trajetoria" class="journey" data-label="trajetória" aria-labelledby="journey-title">
+          <div class="wrap">
+            <h2 id="journey-title" class="title">trajetória</h2>
+            <ol class="timeline">
+              <li>
+                <p class="tl-date">mar 2026 — hoje</p>
+                <h3 class="tl-place">eucatex</h3>
+                <p class="tl-role">jovem aprendiz | inovação e transformação digital</p>
+                <p class="tl-text">atuação no levantamento de requisitos, análise de regras de negócio, modelagem bpmn, desenvolvimento e implantação de soluções em plataformas bpm, integrações, testes funcionais, homologação e sustentação de processos corporativos.</p>
+              </li>
+              <li>
+                <p class="tl-date">2025 — em andamento</p>
+                <h3 class="tl-place">ceunsp</h3>
+                <p class="tl-role">tecnologia em análise e desenvolvimento de sistemas</p>
+                <p class="tl-text">formação superior voltada à engenharia de software, análise de requisitos, arquitetura de sistemas, bancos de dados e soluções tecnológicas aplicadas ao negócio.</p>
+              </li>
+              <li>
+                <p class="tl-date">jan 2023 — dez 2024</p>
+                <h3 class="tl-place">senai</h3>
+                <p class="tl-role">técnico em análise e desenvolvimento de sistemas</p>
+                <p class="tl-text">1.200 horas de formação técnica em desenvolvimento de software, lógica de programação, modelagem de sistemas e bancos de dados.</p>
+              </li>
+            </ol>
           </div>
-          <div class="connect-panel">
-            <div class="connect-links">
-              <a
-                href="https://wa.me/5511985941230"
-                target="_blank"
-                rel="noreferrer"
-              >
-                <span class="connect-icon" aria-hidden="true">
-                  <img
-                    decoding="async"
-                    loading="lazy"
-                    src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/whatsapp.svg"
-                    alt=""
-                  />
-                </span>
-                <span>WhatsApp</span>
-                <strong>+55 (11) 98594-1230</strong>
-              </a>
-              <a href="mailto:vidalrafaelbaldoni@gmail.com">
-                <span class="connect-icon" aria-hidden="true">
-                  <img
-                    decoding="async"
-                    loading="lazy"
-                    src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/gmail.svg"
-                    alt=""
-                  />
-                </span>
-                <span>Email</span>
-                <strong>vidalrafaelbaldoni@gmail.com</strong>
-              </a>
-              <a
-                href="https://www.linkedin.com/in/vidaaal/"
-                target="_blank"
-                rel="noreferrer"
-              >
-                <span class="connect-icon" aria-hidden="true">
-                  <img
-                    decoding="async"
-                    loading="lazy"
-                    src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/linkedin.svg"
-                    alt=""
-                  />
-                </span>
-                <span>LinkedIn</span>
-                <strong>https://www.linkedin.com/in/vidaaal/</strong>
-              </a>
-              <a
-                href="https://github.com/vidaaal"
-                target="_blank"
-                rel="noreferrer"
-              >
-                <span class="connect-icon" aria-hidden="true">
-                  <img
-                    decoding="async"
-                    loading="lazy"
-                    src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/github.svg"
-                    alt=""
-                  />
-                </span>
-                <span>GitHub</span>
-                <strong>https://github.com/vidaaal</strong>
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
-    </main>
+        </section>
 
-    <div class="project-modal" id="project-modal" aria-hidden="true">
-      <div class="project-modal-backdrop" data-close-modal></div>
-      <article
-        class="project-modal-panel"
-        role="dialog"
-        aria-modal="true"
-        aria-labelledby="modal-title"
-      >
-        <button
-          class="modal-close"
-          type="button"
-          data-close-modal
-          aria-label="Fechar projeto"
-        >
-          Fechar
-        </button>
-        <div class="modal-content">
-          <p class="modal-kicker" data-project-index>Projeto 001</p>
-          <h2 id="modal-title" data-project-title>EcoWay</h2>
-          <p data-project-description></p>
-          <a
-            class="modal-link"
-            href="#"
-            target="_blank"
-            rel="noreferrer"
-            data-project-link
-            >Ver projeto online</a
-          >
-          <div class="modal-grid">
-            <div>
-              <h3>Recursos</h3>
-              <ul data-project-features></ul>
+        <section id="ferramentas" class="tools-section inverse" data-label="ferramentas" aria-labelledby="tools-title">
+          <div class="wrap">
+            <div class="tools-head">
+              <h2 id="tools-title" class="title">ferramentas</h2>
+              <p>o que uso para modelar processos, configurar fluxos, validar regras e integrar sistemas.</p>
             </div>
-            <div>
-              <h3>Tecnologias</h3>
-              <ul class="modal-tags" data-project-tags></ul>
-            </div>
+            <ul class="tool-grid">
+                <li class="tool tool-main"><img src="assets/tools/bpmn-2-0.svg" alt="" width="48" height="48" loading="lazy"><span class="tool-name">bpmn 2.0</span><span class="tool-use">modelagem</span></li>
+                <li class="tool tool-main"><img src="assets/tools/lecom.png" alt="" width="48" height="48" loading="lazy"><span class="tool-name">lecom</span><span class="tool-use">bpm e formulários</span></li>
+                <li class="tool tool-main"><img src="assets/tools/power-automate.svg" alt="" width="48" height="48" loading="lazy"><span class="tool-name">power automate</span><span class="tool-use">automação</span></li>
+                <li class="tool"><img src="assets/tools/java.svg" alt="" width="48" height="48" loading="lazy"><span class="tool-name">java</span></li>
+                <li class="tool"><img src="assets/tools/typescript.svg" alt="" width="48" height="48" loading="lazy"><span class="tool-name">typescript</span></li>
+                <li class="tool"><img src="assets/tools/python.svg" alt="" width="48" height="48" loading="lazy"><span class="tool-name">python</span></li>
+                <li class="tool"><img src="assets/tools/react.svg" alt="" width="48" height="48" loading="lazy"><span class="tool-name">react</span></li>
+                <li class="tool"><img src="assets/tools/nodejs.svg" alt="" width="48" height="48" loading="lazy"><span class="tool-name">node.js</span></li>
+                <li class="tool"><img src="assets/tools/mysql.svg" alt="" width="48" height="48" loading="lazy"><span class="tool-name">mysql</span></li>
+                <li class="tool"><img src="assets/tools/github.svg" alt="" width="48" height="48" loading="lazy"><span class="tool-name">github</span></li>
+            </ul>
           </div>
-          <div class="Areadme-content" data-project-Areadme></div>
-        </div>
-      </article>
+        </section>
+
+        <section id="contato" class="contact inverse" data-label="contato" aria-labelledby="contact-title">
+          <div class="wrap contact-inner">
+            <p class="contact-lead">sempre tem algo novo para aprender. vamos trocar ideias sobre processos, tecnologia e aprendizado.</p>
+            <h2 id="contact-title" class="contact-big">
+              <a href="mailto:vidalrafaelbaldoni@gmail.com" class="contact-link">vamos conversar</a>
+            </h2>
+            <footer class="foot">
+              <a class="link-draw" href="mailto:vidalrafaelbaldoni@gmail.com">vidalrafaelbaldoni@gmail.com</a>
+              <a class="link-draw" href="https://www.linkedin.com/in/vidaaal/" target="_blank" rel="noopener noreferrer">linkedin</a>
+              <a class="link-draw" href="https://github.com/vidaaal" target="_blank" rel="noopener noreferrer">github</a>
+              <span>© 2026 rafael vidal</span>
+            </footer>
+          </div>
+        </section>
+
+      </main>
     </div>
-
-    <div class="project-modal stack-modal" id="stack-modal" aria-hidden="true">
-      <div class="project-modal-backdrop" data-close-stack></div>
-      <article
-        class="project-modal-panel stack-modal-panel"
-        role="dialog"
-        aria-modal="true"
-        aria-labelledby="stack-modal-title"
-      >
-        <button
-          class="modal-close"
-          type="button"
-          data-close-stack
-          aria-label="Fechar tecnologias"
-        >
-          Fechar
-        </button>
-        <div class="modal-content stack-modal-content">
-          <p class="modal-kicker" data-stack-kicker>Tecnologias</p>
-          <h2 id="stack-modal-title" data-stack-title>Frontend</h2>
-          <p data-stack-description></p>
-          <div class="stack-detail-grid" data-stack-tools></div>
-          <div class="stack-info-grid">
-            <div>
-              <h3>Como uso</h3>
-              <ul data-stack-uses></ul>
-            </div>
-            <div>
-              <h3>Foco atual</h3>
-              <ul data-stack-focus></ul>
-            </div>
-          </div>
-        </div>
-      </article>
-    </div>
-
-    <footer class="site-footer">
-      <div class="footer-bar">
-        <div class="footer-profile">
-          <img
-            src="assets/profile.png"
-            alt="Rafael Vidal"
-            loading="lazy"
-            decoding="async"
-          />
-          <div>
-            <strong>Rafael Vidal</strong>
-            <span>Desenvolvedor Full Stack · BR</span>
-          </div>
-        </div>
-
-        <div class="footer-center">
-          <span
-            >© 2026 Rafael Baldoni Vidal - Todos os direitos reservados
-          </span>
-        </div>
-
-        <nav class="footer-social" aria-label="Links sociais">
-          <a
-            href="https://www.linkedin.com/in/rafael-baldoni-vidal-8625a3272/"
-            target="_blank"
-            rel="noreferrer"
-            aria-label="LinkedIn"
-          >
-            <img
-              decoding="async"
-              loading="lazy"
-              src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/linkedin.svg"
-              alt=""
-            />
-          </a>
-          <a
-            href="https://github.com/vidaaal"
-            target="_blank"
-            rel="noreferrer"
-            aria-label="GitHub"
-          >
-            <img
-              decoding="async"
-              loading="lazy"
-              src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/github.svg"
-              alt=""
-            />
-          </a>
-          <a href="mailto:vidalrafaelbaldoni@gmail.com" aria-label="Email">
-            <img
-              decoding="async"
-              loading="lazy"
-              src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/gmail.svg"
-              alt=""
-            />
-          </a>
-          <a
-            href="https://wa.me/5511985941230"
-            target="_blank"
-            rel="noreferrer"
-            aria-label="WhatsApp"
-          >
-            <img
-              decoding="async"
-              loading="lazy"
-              src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/whatsapp.svg"
-              alt=""
-            />
-          </a>
-        </nav>
-      </div>
-      <span>Rafael Vidal</span>
-      <span>Portfólio 2026</span>
-    </footer>
-
-    <script type="module" src="three-scene.js?v=bw-green-accents"></script>
-    <script
-      defer
-      src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"
-      referrerpolicy="no-referrer"
-    ></script>
-    <script defer src="script.js?v=project-key-fix"></script>
-  </body>
+  </div>
+</body>
 </html>
